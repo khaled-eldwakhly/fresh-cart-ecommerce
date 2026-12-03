@@ -12,7 +12,7 @@ A fast, responsive online store where shoppers can browse products, add them to 
 [Product details page](./screenshots/product-details.png)
 [Wishlist page](./screenshots/wishlist.png)
 [All orders page](./screenshots/all-orders.png)
-[Sidebar page](./screenshots/mobile-sidebar.png)
+[Sidebar](./screenshots/mobile-sidebar.png)
 [Profile page](./screenshots/tablet-profile.png)
 
 ## Features
