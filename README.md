@@ -44,6 +44,13 @@ A fast, responsive online store where shoppers can browse products, add them to 
 - Sonner (notifications)
 - Font Awesome and Lucide (icons)
 
+## ENV Variables
+
+- BASE_URL_V_1
+- BASE_URL_V_2
+- NEXTAUTH_URL
+- NEXTAUTH_SECRET
+
 ## Getting Started
 
 git clone [\[repo link\]](https://github.com/khaled-eldwakhly/fresh-cart-ecommerce)
