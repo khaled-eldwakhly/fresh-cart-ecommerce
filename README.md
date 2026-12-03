@@ -43,7 +43,7 @@ A fast, responsive online store where shoppers can browse products, add them to 
 - React Hook Form and Zod (forms and validation)
 - Motion (animations)
 - Swiper and Embla (carousels)
-- Sonner (notifications)
+- Sonner toast with shadcn (notifications)
 - Font Awesome and Lucide (icons)
 
 ## ENV Variables
