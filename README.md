@@ -14,10 +14,12 @@ A fast, responsive online store where shoppers can browse products, add them to 
 [All orders page](./screenshots/all-orders.png)
 [Sidebar](./screenshots/mobile-sidebar.png)
 [Profile page](./screenshots/tablet-profile.png)
+[Signin page](./screenshots/signin.png)
+[Signup page](./screenshots/signup.png)
 
 ## Features
 
-- User authentication (sign up and sign in)
+- User authentication (sign up, sign in, forgot password, verify email, reset password)
 - Home page
 - Browse products, categories, and brands
 - Product reviews
