@@ -55,6 +55,13 @@ A fast, responsive online store where shoppers can browse products, add them to 
 
 ## Getting Started
 
-git clone [\[repo link\]](https://github.com/khaled-eldwakhly/fresh-cart-ecommerce)
+git clone <https://github.com/khaled-eldwakhly/fresh-cart-ecommerce>
+cd <fresh-cart>
 npm install
 npm run dev
+
+## Available Scripts
+
+- npm run dev — start the development server
+- npm run build — build the production app
+- npm run preview — preview the production build
